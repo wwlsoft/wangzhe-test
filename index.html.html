@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101326">
+<title>测测你的灵魂对应哪个王者荣耀游戏人物</title>
+<style>
+:root{--bg:#0b1020;--panel:#151d34;--gold:#e8c77b;--muted:#aab3ca;--line:#2d3857;--pink:#e99bb8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#26304e 0,transparent 42%),radial-gradient(ellipse at 90% 90%,#312342 0,transparent 35%),var(--bg);color:#f5f2eb;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh}
+button{font:inherit;cursor:pointer}.shell{width:min(900px,100%);margin:auto;padding:26px 18px 50px}.topline{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px;letter-spacing:.14em}.brand{color:var(--gold);font-weight:800}.hero{text-align:center;padding:58px 14px 35px}.eyebrow{color:var(--gold);letter-spacing:.24em;font-size:12px}.hero h1{font-size:clamp(30px,6vw,54px);line-height:1.2;margin:18px auto 14px;max-width:760px;background:linear-gradient(110deg,#fff4d4,#e8c77b 55%,#e9a8c4);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:#c3c9d8;line-height:1.8;max-width:570px;margin:0 auto}.ornament{width:100px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:26px auto}.panel{background:linear-gradient(145deg,rgba(27,37,65,.96),rgba(18,25,45,.96));border:1px solid rgba(232,199,123,.25);border-radius:24px;box-shadow:0 22px 65px #0005;overflow:hidden}.start-inner{text-align:center;padding:35px 25px 38px}.chips{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:22px 0}.chip{border:1px solid var(--line);color:#cbd2e3;border-radius:99px;padding:7px 13px;font-size:12px}.primary{border:0;border-radius:999px;padding:14px 34px;background:linear-gradient(100deg,#e7c57a,#f2dda8);color:#252033;font-weight:800;box-shadow:0 8px 25px #e8c77b30;transition:.2s}.primary:hover{transform:translateY(-2px);filter:brightness(1.06)}.subtle{border:1px solid #59627c;color:#d8dced;background:transparent;border-radius:999px;padding:12px 23px}.hidden{display:none!important}.quiz{padding:25px clamp(18px,5vw,42px) 32px}.quiz-head{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:13px}.progress{height:6px;background:#29334f;border-radius:9px;margin:15px 0 32px;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,#d5ad62,#f1dba5,#df9fbd);border-radius:9px;transition:width .35s}.q-kicker{color:var(--gold);font-size:12px;letter-spacing:.16em}.question{font-size:clamp(21px,4vw,29px);line-height:1.5;margin:12px 0 24px}.options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.option{background:#1b2743;border:1px solid #354363;color:#eef0f7;border-radius:15px;padding:17px 16px;text-align:left;min-height:78px;display:flex;gap:12px;align-items:center;transition:.2s}.option:hover{border-color:var(--gold);background:#263451;transform:translateY(-2px)}.option.selected{border-color:var(--gold);background:#3b3541;box-shadow:inset 0 0 0 1px var(--gold)}.letter{flex:0 0 28px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#303d5c;color:var(--gold);font-size:12px}.nav{display:flex;justify-content:space-between;align-items:center;margin-top:28px;gap:12px}.nav button:disabled{opacity:.35;cursor:not-allowed}.fade{animation:fade .35s ease}@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}.result{padding:clamp(20px,5vw,44px);--accent:#e8c77b}.result-card{border:1px solid color-mix(in srgb,var(--accent),transparent 45%);border-radius:22px;padding:clamp(22px,5vw,42px);background:radial-gradient(ellipse at 90% 0%,color-mix(in srgb,var(--accent),transparent 86%),transparent 55%),#141d34}.result-label{color:var(--accent);font-size:12px;letter-spacing:.2em}.hero-name{font-size:clamp(34px,7vw,58px);margin:12px 0 4px;line-height:1.15}.hero-tag{font-size:15px;color:var(--accent);letter-spacing:.08em}.quote{font-size:clamp(17px,3vw,22px);line-height:1.6;margin:25px 0;padding-left:16px;border-left:3px solid var(--accent)}.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.info{background:#1d2944;border:1px solid #34415f;border-radius:15px;padding:17px}.info h3{font-size:13px;color:var(--accent);margin:0 0 9px}.info p{font-size:14px;line-height:1.8;color:#d6dceb;margin:0}.reason{margin-top:14px;background:#1d2944;border-radius:15px;padding:18px;color:#d6dceb;line-height:1.85;font-size:14px}.scoreline{display:flex;justify-content:space-between;color:#aeb8ce;font-size:12px;margin:17px 0 7px}.meter{height:5px;background:#303b58;border-radius:9px;overflow:hidden}.meter span{display:block;height:100%;background:var(--accent);border-radius:9px}.result-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.fine{font-size:11px;color:#8994ad;text-align:center;margin-top:22px;line-height:1.7}.footer{text-align:center;color:#79849e;font-size:11px;padding:24px 0}.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#f1dda8;color:#211d2c;padding:10px 16px;border-radius:30px;font-size:13px;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}
+@media(max-width:580px){.shell{padding:17px 12px 35px}.hero{padding:43px 5px 28px}.options{grid-template-columns:1fr}.option{min-height:66px;padding:14px}.result-grid{grid-template-columns:1fr}.quiz{padding:20px 16px 25px}.nav{margin-top:22px}.start-inner{padding:28px 17px}.hero h1{font-size:34px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body><main class="shell">
+<div class="topline"><span class="brand">HERO · SOUL TEST</span><span>趣味人格探索 · 非官方测试</span></div>
+<section id="home" class="hero fade"><div class="eyebrow">DISCOVER YOUR INNER HERO</div><h1>测测你的灵魂<br>对应哪个王者荣耀游戏人物</h1><p>不考操作，不问段位。只从生活里的小选择，寻找你性格深处的英雄气质。</p><div class="ornament"></div>
+<div class="panel"><div class="start-inner"><div style="font-size:34px">✦</div><h2 style="margin:10px 0;color:#f4e6c5">40 道生活情境题，遇见另一个自己</h2><p style="color:#aeb8ce;line-height:1.8">凭第一直觉作答，没有标准答案。完成后将根据你的选择，匹配一位与你气质相近的王者英雄。</p><div class="chips"><span class="chip">约 5–8 分钟</span><span class="chip">40 道单选</span><span class="chip">12 位英雄画像</span><span class="chip">结果可分享</span></div><button class="primary" id="start">开启灵魂测试</button></div></div></section>
+<section id="quiz" class="panel quiz hidden"><div class="quiz-head"><span id="counter">QUESTION 01 / 40</span><span id="percent">进度 0%</span></div><div class="progress"><div class="bar" id="bar"></div></div><div id="questionArea" class="fade"><div class="q-kicker" id="qkicker">01 · 日常选择</div><h2 class="question" id="prompt"></h2><div class="options" id="options"></div></div><div class="nav"><button class="subtle" id="prev">上一题</button><button class="primary" id="next" disabled>下一题</button></div></section>
+<section id="result" class="panel result hidden"><div id="resultCard" class="result-card fade"><div class="result-label">YOUR INNER HERO</div><div style="font-size:12px;color:#aeb8ce;margin-top:15px">你的灵魂对应</div><h2 class="hero-name" id="heroName"></h2><div class="hero-tag" id="heroTag"></div><div class="quote" id="quote"></div><div class="result-grid"><div class="info"><h3>性格画像</h3><p id="traits"></p></div><div class="info"><h3>你的隐藏优势</h3><p id="strength"></p></div></div><div class="reason"><b style="color:var(--accent)">为什么是 TA？</b><div id="reason" style="margin-top:7px"></div></div><div class="reason"><b style="color:var(--accent)">趣味彩蛋</b><div id="easter" style="margin-top:7px"></div></div><div id="meters"></div><div class="fine">本测试为娱乐向性格联想，不代表官方设定或专业心理测评。英雄形象及名称归其权利方所有。</div></div><div class="result-actions"><button class="primary" id="again">重新测试</button><button class="subtle" id="share">复制结果文案</button></div></section>
+<div class="footer">A LITTLE MIRROR OF YOUR SOUL · FOR FUN ONLY</div></main><div class="toast" id="toast">已复制，快去分享吧！</div>
+<script>
+const dims=["勇气","共情","谋略","自由","韧性"];
+const questions=[
+["如果临时接到一个陌生任务，你通常会……",["先接下来，边做边摸索",[4,0,1,1,2]],["先问清目标和边界，再开始",[1,1,4,0,2]],["找人一起做，互相补位",[1,4,1,1,2]],["先判断值不值得投入",[0,0,4,3,1]]],
+["朋友聚会突然冷场，你会……",["主动抛个话题带动气氛",[2,4,0,3,1]],["安静听着，等合适时再说",[0,2,2,1,2]],["提议玩个小游戏",[2,2,0,4,1]],["照顾落单的人，和他聊聊",[0,4,1,1,2]]],
+["面对一件拖了很久的事，你更可能……",["定个截止日期，今天就开工",[4,0,2,0,3]],["拆成小步骤慢慢推进",[1,0,4,0,4]],["等灵感来了再一口气完成",[1,0,1,4,2]],["找个伙伴互相监督",[1,3,1,1,4]]],
+["别人误解了你的意思，你会……",["马上解释，不想留误会",[3,3,0,1,1]],["先冷静，找机会说清楚",[1,1,4,0,3]],["有点委屈，但不急着争辩",[0,4,1,1,2]],["用行动证明，不多解释",[3,0,1,1,4]]],
+["周末计划被临时打乱，你会……",["马上想出替代方案",[3,0,3,3,2]],["有点失落，重新安排节奏",[0,2,2,1,3]],["觉得也不错，顺其自然",[1,1,0,4,2]],["先确认同行的人是否失望",[0,4,1,1,2]]],
+["团队讨论出现分歧，你倾向于……",["把话挑明，推动大家决策",[4,1,2,0,2]],["听完每个人，再找共同点",[1,4,3,0,2]],["列出利弊，用事实说话",[1,0,4,0,2]],["提出一个新方向跳出争论",[2,1,2,4,1]]],
+["收到一条让你不舒服的消息，你会……",["直接问清楚对方的意思",[4,1,0,1,2]],["先放一放，等情绪过去",[1,1,2,1,4]],["找信任的人聊聊",[0,4,1,1,2]],["分析字里行间，判断真实意图",[0,0,4,1,2]]],
+["做选择时，你最看重……",["是否符合自己的原则",[3,1,1,2,3]],["会不会影响重要的人",[0,4,1,0,2]],["长期结果是否划算",[1,0,4,0,3]],["有没有新鲜感和可能性",[1,1,1,4,1]]],
+["朋友向你倾诉烦恼，你通常……",["先陪伴，让对方把话说完",[0,4,1,0,2]],["帮他梳理问题和解决步骤",[1,2,4,0,2]],["鼓励他行动起来",[4,2,0,1,2]],["尊重他的节奏，不急着给建议",[0,3,1,2,3]]],
+["遇到排队很久、进度很慢的情况，你会……",["问问有没有更高效的办法",[3,0,3,1,2]],["耐心等待，做自己的事",[0,1,1,1,4]],["和身边的人聊聊天",[1,3,0,3,1]],["重新评估是否值得继续等",[1,0,4,2,2]]],
+["你更喜欢哪种工作节奏？",["目标明确，快速推进",[4,0,2,0,2]],["稳定有序，按计划完成",[0,0,4,0,4]],["自由安排，保留发挥空间",[1,0,1,4,2]],["大家协作，互相支持",[1,4,1,1,2]]],
+["当你发现自己犯了错，你会……",["第一时间承认并补救",[4,1,1,0,3]],["先弄清原因，避免再犯",[1,0,4,0,3]],["担心让别人失望，主动道歉",[0,4,1,0,2]],["消化情绪后重新来过",[1,1,1,2,4]]],
+["面对陌生环境，你通常……",["主动认识新朋友",[3,4,0,3,1]],["先观察规则和氛围",[0,0,4,1,2]],["找到感兴趣的事就投入",[1,0,1,4,2]],["慢慢适应，不勉强自己",[0,1,1,1,4]]],
+["如果有一天完全属于自己，你会……",["挑战一件一直想做的事",[4,0,1,4,1]],["整理生活，让一切清爽起来",[0,0,4,0,3]],["约重要的人好好相处",[0,4,0,1,2]],["随心探索，不设固定路线",[1,1,0,4,2]]],
+["别人向你求助，但你手头也很忙，你会……",["先判断紧急程度再协调",[2,1,4,0,2]],["尽量挤时间帮忙",[1,4,0,0,3]],["坦诚说明情况，给可行替代方案",[2,1,4,1,2]],["先处理自己的事，之后再帮",[1,0,2,2,4]]],
+["你更容易被哪种人打动？",["有担当、说到做到的人",[3,1,1,0,4]],["温柔细腻、懂得体谅的人",[0,4,1,0,2]],["聪明清醒、有独立判断的人",[1,0,4,1,2]],["有趣洒脱、不被定义的人",[1,1,1,4,1]]],
+["一个计划连续受挫，你会……",["换方法继续冲",[4,0,1,2,4]],["暂停复盘，重新规划",[1,0,4,0,4]],["找伙伴一起扛过去",[1,4,1,0,3]],["暂时转移注意力再回来",[1,1,1,4,3]]],
+["你在群聊里通常是……",["发起话题和活动的人",[3,3,0,4,1]],["认真回复每个人的人",[0,4,1,0,2]],["关键时刻出来解决问题的人",[3,0,4,0,3]],["潜水围观但什么都知道的人",[0,1,4,1,2]]],
+["面对复杂信息，你会先……",["抓住重点，快速行动",[4,0,2,1,2]],["分类整理，建立框架",[0,0,4,0,3]],["问问相关的人怎么看",[0,4,2,0,2]],["先找最有趣的部分研究",[1,0,2,4,1]]],
+["你希望别人如何记住你？",["可靠、有勇气",[4,1,0,0,3]],["温暖、值得信任",[0,4,0,0,3]],["聪明、有自己的想法",[1,0,4,1,2]],["鲜活、自由、不无聊",[1,1,0,4,1]]],
+["突然有半天空闲，你会……",["完成一个搁置的小目标",[3,0,2,0,3]],["找家舒服的店慢慢待着",[0,2,0,3,2]],["约朋友见面聊聊天",[0,4,0,1,2]],["去没去过的地方走走",[1,1,0,4,2]]],
+["看到不公平的事情，你会……",["站出来表达立场",[4,2,0,0,2]],["先确认事实，再决定怎么做",[1,0,4,0,2]],["关心受到影响的人",[1,4,1,0,2]],["寻找更有效的解决途径",[2,1,4,1,2]]],
+["你最不喜欢哪种状态？",["明明能做却一直犹豫",[3,0,1,0,2]],["身边的人彼此冷漠",[0,4,0,0,1]],["事情混乱、没有章法",[0,0,4,0,2]],["生活一成不变、没有空间",[1,0,0,4,1]]],
+["朋友临时爽约，你会……",["直接表达自己的感受",[3,2,0,1,1]],["理解对方可能有难处",[0,4,1,0,2]],["重新安排自己的时间",[1,0,3,2,3]],["觉得正好获得独处时间",[0,1,0,4,2]]],
+["面对一个看起来很难的目标，你会……",["先试了再说",[4,0,1,2,2]],["研究成功路径和资源",[1,0,4,0,2]],["找同伴一起挑战",[2,4,1,1,2]],["确认它是否真的值得",[0,0,4,2,2]]],
+["你更习惯怎样表达关心？",["在对方需要时挺身而出",[4,3,0,0,2]],["记住细节，默默照顾",[0,4,1,0,2]],["给出实际建议和资源",[1,2,4,0,2]],["带对方体验新鲜事",[1,2,0,4,1]]],
+["事情很多时，你最常用的办法是……",["按重要程度立刻处理",[3,0,4,0,2]],["列清单逐项完成",[0,0,4,0,4]],["先完成最有动力的部分",[2,0,1,4,1]],["和相关的人分工合作",[1,4,2,0,2]]],
+["你对规则的态度更接近……",["规则应当保护公平与秩序",[2,1,3,0,2]],["合理就遵守，不合理会质疑",[3,0,3,2,1]],["规则是参考，方法可以灵活",[1,0,1,4,1]],["先理解规则背后的原因",[0,0,4,0,2]]],
+["别人夸奖你时，你通常……",["大方接受，也会回夸对方",[2,3,0,2,1]],["有点不好意思，转移话题",[0,2,1,1,2]],["记下认可，继续做好事情",[1,0,3,0,3]],["觉得开心，想把快乐分享出去",[1,4,0,3,1]]],
+["如果要学一项新技能，你会……",["直接上手练习",[4,0,1,2,2]],["先看教程和原理",[0,0,4,0,2]],["找老师或伙伴一起学",[1,4,1,0,2]],["用自己喜欢的方式试验",[1,0,1,4,2]]],
+["你更相信哪句话？",["行动会带来答案",[4,0,1,1,2]],["善意能让关系走得更远",[0,4,0,0,2]],["看清局势比盲目努力重要",[0,0,4,0,2]],["人生不必只有一种活法",[1,1,0,4,1]]],
+["面对压力，你通常会……",["把压力变成行动动力",[4,0,1,1,4]],["找人倾诉、获得支持",[0,4,0,1,2]],["分析压力来源逐个处理",[1,0,4,0,3]],["暂时抽离，恢复状态",[0,1,1,4,3]]],
+["如果朋友做了与你不同的决定，你会……",["说出担忧，但尊重选择",[2,3,1,0,2]],["支持对方，陪他承担结果",[1,4,0,0,3]],["讨论不同方案的利弊",[0,1,4,0,2]],["觉得每个人都有自己的路",[1,1,0,4,2]]],
+["你整理房间时最在意……",["东西好找，效率优先",[1,0,4,0,2]],["舒适温馨，有生活气息",[0,3,0,2,2]],["断舍离，保持轻盈",[1,0,1,3,3]],["按自己的习惯，不必完美",[0,0,0,4,2]]],
+["当一个人向你道歉，你会……",["看对方是否愿意改正",[2,1,3,0,3]],["愿意理解，也希望好好沟通",[0,4,1,0,2]],["接受道歉，但保留边界",[2,1,2,1,3]],["不纠结过去，向前看",[1,1,0,3,3]]],
+["你更享受哪种成就感？",["突破难关，证明自己",[4,0,1,1,3]],["帮助别人变得更好",[1,4,0,0,2]],["把复杂问题理顺",[1,0,4,0,3]],["创造出独一无二的东西",[1,0,1,4,1]]],
+["遇到意见强势的人，你会……",["坚定表达自己的底线",[4,1,0,0,3]],["先听懂对方真正想要什么",[0,3,4,0,1]],["用事实和逻辑回应",[1,0,4,0,2]],["不纠缠，寻找别的路径",[1,0,1,4,2]]],
+["你做决定后最常出现的状态是……",["立刻开始，不想拖延",[4,0,1,1,2]],["再检查一遍细节",[0,0,4,0,2]],["和重要的人同步一下",[1,4,1,0,1]],["边走边调整，保持弹性",[1,0,1,4,2]]],
+["如果生活是一场旅行，你更像……",["带队探索未知路线的人",[4,1,1,3,2]],["照顾同伴体验的人",[1,4,0,1,2]],["提前做好攻略的人",[0,0,4,1,2]],["随时可能拐进小巷的人",[1,1,0,4,1]]],
+["经历一段低谷后，你更可能……",["重新振作，给自己一个目标",[3,0,1,1,4]],["接受情绪，慢慢修复",[0,3,1,1,4]],["总结经验，变得更成熟",[1,0,4,0,4]],["换个环境，开启新篇章",[1,1,0,4,3]]]
+];
+const heroes=[
+{name:"李白",tag:"自由不羁 · 浪漫行动派",color:"#a9c9f0",p:[3.8,1.8,2.5,4.8,3.1],traits:"洒脱、有创造力，讨厌被刻板规则束缚。你有自己的节奏，愿意为热爱奔赴，也懂得给生活留白。",strength:"你很会在限制中找到新出口。看似随性，关键时刻却有自己的判断与坚持。",reason:"你的选择呈现出较强的自主性、行动意愿和探索倾向。你不喜欢被安排得太满，更愿意亲自体验、边走边调整。",easter:"你的隐藏被动：独处充电。社交电量归零时，去散个步就能重新上线。",quote:"“路是自己走出来的，风也是。”"},
+{name:"诸葛亮",tag:"冷静洞察 · 策略规划派",color:"#9dc7e9",p:[2.0,2.1,4.9,1.8,3.8],traits:"理性、敏锐、擅长拆解问题。你习惯先看全局，再决定下一步，不容易被一时情绪带偏。",strength:"复杂事情到了你手里，往往能被拆成清晰步骤。你擅长发现别人忽略的关键点。",reason:"你的答案更偏向信息整理、长期判断和结构化解决问题。比起立刻冲刺，你更愿意先把局势看明白。",easter:"你的隐藏技能：脑内复盘。聊天结束半小时后，你还能想出三种更好的表达方式。",quote:"“看清棋局的人，不急着落子。”"},
+{name:"铠",tag:"沉稳可靠 · 默默担当派",color:"#c4b5d9",p:[4.2,2.2,2.2,1.8,4.8],traits:"有责任感、耐压、重承诺。你不一定擅长说漂亮话，但关键时刻总能让人安心。",strength:"持续推进和扛住压力的能力。别人慌乱时，你往往是那个先稳住局面的人。",reason:"你的选择体现出较强的韧性和担当。你更重视把事情做好，而不是把自己表现得多耀眼。",easter:"你的隐藏技能：低调守护。嘴上说“没事”，实际已经把后续安排得明明白白。",quote:"“不必声张，站在那里就是答案。”"},
+{name:"大乔",tag:"温柔共情 · 关系连接派",color:"#e6aeca",p:[1.8,4.9,2.8,2.7,3.2],traits:"细腻、体贴，善于感知气氛变化。你珍惜关系，也愿意用耐心和理解让身边的人舒服。",strength:"建立信任、协调关系和照顾他人感受。你能让不同的人找到共同语言。",reason:"你的答案中，倾听、陪伴和照顾他人感受的倾向比较突出。你重视人与人之间的连接。",easter:"你的隐藏技能：气氛雷达。谁今天不太开心，你可能比本人更早发现。",quote:"“温柔不是退让，是让彼此都有归处。”"},
+{name:"孙尚香",tag:"果敢独立 · 目标冲锋派",color:"#f0a77c",p:[4.9,1.8,2.6,3.3,3.4],traits:"直接、有主见、执行力强。遇到想做的事，你更愿意先迈出第一步，再在过程中修正。",strength:"快速启动和把想法落地。你能在犹豫的人群里率先打开局面。",reason:"你的选择更偏向果断、行动和自我驱动。你不太愿意长期停留在空想阶段。",easter:"你的隐藏技能：临场启动。别人还在做心理建设，你已经开始第一轮尝试。",quote:"“想做就去做，答案在路上。”"},
+{name:"王昭君",tag:"清醒克制 · 温柔坚定派",color:"#9edce6",p:[2.8,3.6,3.7,2.2,4.1],traits:"情绪稳定、观察细致，外柔内有原则。你愿意理解别人，但也知道什么事情不能轻易妥协。",strength:"在复杂关系中保持清醒，同时兼顾理性与体谅。你有很好的边界感。",reason:"你的选择体现出冷静处理、审慎判断和适度共情。你通常不会为了短暂情绪放弃长期判断。",easter:"你的隐藏技能：安静回血。看起来没什么波澜，其实一直在悄悄积蓄力量。",quote:"“心有分寸，温柔自有锋芒。”"},
+{name:"曜",tag:"热血好奇 · 成长探索派",color:"#e9bd70",p:[4.1,2.7,2.1,4.2,3.3],traits:"热情、好奇、愿意尝试。你喜欢新鲜体验，也能从一次次实践中快速成长。",strength:"把挫折转化为经验的能力。你不怕从零开始，愿意不断刷新自己的可能性。",reason:"你的选择表现出探索欲、行动力和灵活性。你愿意尝试不同路径，而不是困在唯一答案里。",easter:"你的隐藏技能：越挫越想试。失败对你来说经常只是“再来一次”的前奏。",quote:"“今天的我，也要比昨天更闪耀一点。”"},
+{name:"蔡文姬",tag:"治愈陪伴 · 快乐补给派",color:"#e9a8c8",p:[1.8,4.8,1.9,3.3,3.4],traits:"热情、真诚、富有感染力。你很在意身边人的感受，也擅长用小小的善意让日常变得柔软。",strength:"给团队带来情绪支持和积极氛围。你能让人感到被看见、被接纳。",reason:"你的答案中，关心他人、分享快乐和维护关系的倾向比较明显。你相信善意能让事情变得更好。",easter:"你的隐藏技能：快乐传染。你的一句“走，吃点好吃的”可能就是朋友的救赎。",quote:"“把温柔分给世界，也别忘了留给自己。”"},
+{name:"花木兰",tag:"独立坚韧 · 双面实力派",color:"#d9a5a1",p:[4.6,2.8,3.4,2.5,4.7],traits:"坚韧、有原则、适应力强。你既能温和沟通，也能在必要时果断站出来。",strength:"切换策略、适应变化，并在压力下保持执行力。你不容易被单一标签定义。",reason:"你的选择兼具行动、韧性和策略性。你能根据情况调整方式，但不会轻易放弃核心目标。",easter:"你的隐藏技能：模式切换。平时佛系，遇到正事立刻进入靠谱模式。",quote:"“我可以温柔，也可以坚定。”"},
+{name:"小乔",tag:"灵动乐观 · 氛围感玩家",color:"#edb1c8",p:[2.6,4.1,1.9,4.4,2.8],traits:"活泼、感性、富有好奇心。你善于发现生活里有趣的小事，也愿意把快乐分享给别人。",strength:"快速融入环境、激活氛围和发现日常惊喜。你让生活不容易变得乏味。",reason:"你的选择体现出开放、社交和体验导向。你喜欢让生活保持一点轻盈和新鲜感。",easter:"你的隐藏技能：把普通日子过出仪式感，连买杯饮料都能开心很久。",quote:"“世界这么大，当然要开心地逛一逛。”"},
+{name:"狄仁杰",tag:"秩序观察 · 细节判断派",color:"#d9c28b",p:[2.4,2.0,4.7,1.8,4.0],traits:"细致、讲原则、重视证据。你不容易被表面现象带走，更习惯确认信息后再做决定。",strength:"发现漏洞、梳理细节和维持秩序。你能让复杂流程变得可靠。",reason:"你的回答偏向规则意识、复核和理性判断。你会先确认事实，再选择最稳妥的处理方式。",easter:"你的隐藏技能：细节记忆。别人随口说过的小事，你可能默默记在心里。",quote:"“细节不会说谎，答案总有迹可循。”"},
+{name:"瑶",tag:"随性灵动 · 温暖陪伴派",color:"#b9d7a4",p:[2.0,4.2,2.1,4.5,2.9],traits:"亲和、灵活、重视体验。你喜欢和舒服的人待在一起，也愿意给彼此留出自由空间。",strength:"适应不同圈子、柔和沟通和保持生活弹性。你能让相处变得轻松。",reason:"你的选择同时体现了共情、自由和弹性。你珍惜关系，但不希望关系成为彼此的束缚。",easter:"你的隐藏技能：轻松破冰。你可能只用一句玩笑，就让陌生场面没那么尴尬。",quote:"“舒服地做自己，就是很好的状态。”"}
+];
+let index=0, answers=Array(questions.length).fill(null);
+const $=id=>document.getElementById(id);
+function show(section){["home","quiz","result"].forEach(id=>$(id).classList.toggle("hidden",id!==section));window.scrollTo({top:0,behavior:"smooth"});}
+function render(){let q=questions[index];$("counter").textContent=`QUESTION ${String(index+1).padStart(2,"0")} / 40`;$("percent").textContent=`进度 ${Math.round((index+1)/40*100)}%`;$("bar").style.width=`${(index+1)/40*100}%`;$("qkicker").textContent=`${String(index+1).padStart(2,"0")} · 生活情境`;$("prompt").textContent=q[0];$("options").innerHTML="";
+q.slice(1).forEach((o,i)=>{let b=document.createElement("button");b.className="option"+(answers[index]===i?" selected":"");b.innerHTML=`<span class="letter">${"ABCD"[i]}</span><span>${o[0]}</span>`;b.onclick=()=>{answers[index]=i;render();};$("options").appendChild(b);});
+$("prev").disabled=index===0;$("next").textContent=index===39?"查看我的灵魂英雄":"下一题";$("next").disabled=answers[index]===null;}
+function calculate(){let s=[0,0,0,0,0];answers.forEach((a,i)=>{let v=questions[i][a+1][1];v.forEach((n,j)=>s[j]+=n);});let max=s.reduce((a,b)=>a+b,0);let norm=s.map(x=>x/max*100);
+let ranked=heroes.map(h=>({h,score:h.p.reduce((sum,p,i)=>sum+Math.pow(p*20-norm[i],2),0)})).sort((a,b)=>a.score-b.score);
+let h=ranked[0].h;return {h,norm,ranked};}
+function showResult(){let {h,norm}=calculate();$("resultCard").style.setProperty("--accent",h.color);$("heroName").textContent=h.name;$("heroTag").textContent=h.tag;$("quote").textContent=h.quote;$("traits").textContent=h.traits;$("strength").textContent=h.strength;$("reason").textContent=h.reason;$("easter").textContent=h.easter;
+$("meters").innerHTML=norm.map((v,i)=>`<div class="scoreline"><span>${dims[i]}</span><span>${Math.round(v)}%</span></div><div class="meter"><span style="width:${v}%"></span></div>`).join("");
+show("result");}
+$("start").onclick=()=>{index=0;answers.fill(null);show("quiz");render();};
+$("prev").onclick=()=>{if(index>0){index--;render();}};
+$("next").onclick=()=>{if(answers[index]===null)return;if(index<39){index++;render();}else showResult();};
+$("again").onclick=()=>{index=0;answers.fill(null);show("home");};
+$("share").onclick=async()=>{let h=calculate().h;let t=`我在「测测你的灵魂对应哪个王者荣耀游戏人物」中匹配到了：${h.name}｜${h.tag}\n${h.quote}\n来测测你的灵魂英雄！`;try{await navigator.clipboard.writeText(t);toast("结果文案已复制！");}catch(e){let ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove();toast("结果文案已复制！");}};
+function toast(t){$("toast").textContent=t;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),1800);}
+</script></body></html>
